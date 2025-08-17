@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PannoMarkers>
+	<FloorPlan file="2BHK_Background.png" originalPath="E:\WorkSpace\PanoTourEditor\Typical_Floor\2BHK\2BHK_Background.png" size="10 10" />
+	<ImagesList>
+		<Image name="BathRoom_A" type="Image" file="BathRoom_A.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Typical_Floor\2BHK\BathRoom_A.jpg" />
+		<Image name="BathRoom_B" type="Image" file="BathRoom_B.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Typical_Floor\2BHK\BathRoom_B.jpg" />
+		<Image name="Bed_Room_A" type="Image" file="Bed_Room_A.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Typical_Floor\2BHK\Bed_Room_A.jpg" />
+		<Image name="Bed_Room_B" type="Image" file="Bed_Room_B.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Typical_Floor\2BHK\Bed_Room_B.jpg" />
+		<Image name="Kitchen" type="Image" file="Kitchen.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Typical_Floor\2BHK\Kitchen.jpg" />
+		<Image name="Kitchen_A" type="Image" file="Kitchen_A.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Typical_Floor\2BHK\Kitchen_A.jpg" />
+		<Image name="Living_Room" type="Image" file="Living_Room.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Typical_Floor\2BHK\Living_Room.jpg" />
+	</ImagesList>
+	<MapData vertices="0.4944689 0 -0.1604092 0.4996908 0 -0.4998307 0.1898598 0 -0.4963494 0.1863785 0 -0.1604092 0.4979502 0 0.4766591 0.4927283 0 -0.04378737 0.1602692 0 -0.04378737 0.1550473 0 0.4836216 0.4962095 0 -0.04204675 0.4996908 0 -0.1604092 -0.0712338 0 -0.1604092 -0.08689938 0 -0.045528 0.1498254 0 0.4766591 0.1567879 0 -0.03682487 -0.1774118 0 -0.03508424 -0.1808931 0 0.4923247 -0.1757086 0 0.5041419 -0.1979318 0 -0.1551461 -0.2843553 0 -0.1477384 -0.2868246 0 -0.07613035 -0.4991795 0 -0.06378412 -0.4893025 0 0.4893264 -0.4967103 0 -0.1502076 -0.128793 0 -0.1600846 -0.118916 0 -0.3921934 -0.4991795 0 -0.3847857 0.1922086 0 -0.1625538 0.1848009 0 -0.439109 -0.1164468 0 -0.4218243 -0.1238545 0 -0.1502076">
+		<Room name="Area_0" targetNode="Kitchen" indices="3 0 1 1 2 3" />
+		<Room name="Area_1" targetNode="Living_Room" indices="7 4 5 5 6 7" />
+		<Room name="Area_2" targetNode="Kitchen_A" indices="11 8 9 9 10 11" />
+		<Room name="Area_3" targetNode="Bed_Room_A" indices="15 12 13 13 14 15" />
+		<Room name="Area_4" targetNode="Bed_Room_B" indices="21 16 17 17 18 19 19 20 21 21 17 19" />
+		<Room name="Area_5" targetNode="BathRoom_A" indices="25 22 23 23 24 25" />
+		<Room name="Area_6" targetNode="BathRoom_B" indices="29 26 27 27 28 29" />
+	</MapData>
+	<EntryPoint name="BathRoom_B" />
+	<Scene>
+		<Node name="BathRoom_A" image="BathRoom_A" title="BathRoom_A" description="" position="-2.59818 0 -3.107422" rotation="0 0 0" view="0 0" clampStart="0" clampEnd="0">
+			<Marker name="BathRoom_A_Marker_1" type="Connection" position="3.349788 -0.2577915 -0.05846977" nextNode="Bed_Room_B">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Bath room" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="BathRoom_B" image="BathRoom_B" title="BathRoom_B" description="" position="1.262317 0 -2.56492" rotation="0 0 0" view="-47.59999 4.199998" clampStart="0" clampEnd="0">
+			<Marker name="BathRoom_B_Marker_10" type="Connection" position="1.068401 -0.04237529 -0.2743158" nextNode="Kitchen_A">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Bath Room" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Bed_Room_A" image="Bed_Room_A" title="Bed_Room_A" description="" position="-0.1342888 0 0.8460191" rotation="0 0 0" view="-238.2 -0.8000029" clampStart="0" clampEnd="0">
+			<Marker name="Bed_Room_A_Marker_3" type="Connection" position="-2.095799 -0.2356556 0.1465533" nextNode="BathRoom_B">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Bed room A" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+			<InfoNode FieldName="BathRoom" InfoValue="Attached" InfoType="String" />
+		</Node>
+		<Node name="Bed_Room_B" image="Bed_Room_B" title="Bed_Room_B" description="" position="-3.369271 0 3.568598" rotation="0 0 0" view="-67.79999 1.200003" clampStart="0" clampEnd="0">
+			<Marker name="Bed_Room_B_Marker_2" type="Connection" position="-3.211009 -0.128991 -0.9817045" nextNode="BathRoom_A">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="BedRoom A" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+			<InfoNode FieldName="BathRoom" InfoValue="Attached" InfoType="String" />
+		</Node>
+		<Node name="Kitchen" image="Kitchen" title="Kitchen" description="" position="3.437798 0 -2.940929" rotation="0 0 0" view="320.3998 3.000015" clampStart="0" clampEnd="0">
+			<Marker name="Kitchen_Marker_6" type="Connection" position="1.008701 -0.1973013 0.1131444" nextNode="Kitchen_A">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Kitchen" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Kitchen_A" image="Kitchen_A" title="Kitchen_A" description="" position="3.437798 0 -0.8728789" rotation="0 0 0" view="35.2 -3.199995" clampStart="0" clampEnd="0">
+			<Marker name="Kitchen_A_Marker_7" type="Connection" position="1.01888 0.010828 0.1759913" nextNode="Living_Room">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<Marker name="Kitchen_A_Marker_9" type="Connection" position="-1.012581 -0.2043828 -0.04598266" nextNode="Kitchen">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Corridor" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Living_Room" image="Living_Room" title="Living_Room" description="" position="3.464655 0 3.209505" rotation="0 0 0" view="138.5999 2.000001" clampStart="0" clampEnd="0">
+			<Marker name="Living_Room_Marker_8" type="Connection" position="-1.959887 -0.03562475 -0.5694029" nextNode="Kitchen_A">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Living Room" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+	</Scene>
+</PannoMarkers>

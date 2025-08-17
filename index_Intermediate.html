@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Right Size</title>
+		<link rel="shortcut icon" type="image/x-icon" href="media/Arrow_Inverted.png" />
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+		<style>
+			body {
+				font-family: Monospace;
+				background-color: #fff;
+			}
+
+			.PanoContainer	{
+				position: absolute;
+				top: 0%;
+				left: 0%;
+				width: 100%;
+				height:96%;
+			}
+
+			.Viewport {
+				top: 0%;
+				left: 0%;
+				width: 100%;
+				height:94%;
+			}
+
+			.ScreenButton	{
+				background-repeat: no-repeat;
+			    width: auto;
+			    height: 6%;
+				float: right;
+				padding-left: 40px;
+			}
+
+			.ScreenButton img	{
+				float: right;
+				max-height: 100%;
+				height: 100%;
+			}
+
+			.ScreenButton img:hover {
+			    opacity: .5;
+			}
+
+		</style>
+	</head>
+
+	<body>
+		<div id="PanoContainer" class="PanoContainer">
+			<div id="Viewport" class="Viewport"></div>
+		</div>
+		<script src="scripts/loader.min.js"></script>
+        <script src="scripts/ViViz.js"></script>
+		<script>
+			var container = document.getElementById("Viewport");
+			var fullScreenButton = document.getElementById('FullScreenButton');
+			var vrButton = document.getElementById('VrButton');
+			var projects = document.getElementById("Projects");
+			var debug = document.getElementById('Debug');
+
+			//var app = new SmartVizX.Application(container);
+			//app.init();
+			ViViZMain(container, fullScreenButton);
+		</script>
+	</body>
+</html>

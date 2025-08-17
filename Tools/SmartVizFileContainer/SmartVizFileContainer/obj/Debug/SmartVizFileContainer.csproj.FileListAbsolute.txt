@@ -1,0 +1,9 @@
+D:\Projects\SmartVizFileContainer\SmartVizFileContainer\bin\Debug\SmartVizFileContainer.exe.config
+D:\Projects\SmartVizFileContainer\SmartVizFileContainer\bin\Debug\SmartVizFileContainer.exe
+D:\Projects\SmartVizFileContainer\SmartVizFileContainer\bin\Debug\SmartVizFileContainer.pdb
+D:\Projects\SmartVizFileContainer\SmartVizFileContainer\obj\Debug\SmartVizFileContainer.csprojResolveAssemblyReference.cache
+D:\Projects\SmartVizFileContainer\SmartVizFileContainer\obj\Debug\SmartVizFileContainer.exe
+D:\Projects\SmartVizFileContainer\SmartVizFileContainer\obj\Debug\SmartVizFileContainer.pdb
+C:\xampp\htdocs\ViVizPlayCanvas\Tools\SmartVizFileContainer\SmartVizFileContainer\bin\Debug\SmartVizFileContainer.exe.config
+C:\xampp\htdocs\ViVizPlayCanvas\Tools\SmartVizFileContainer\SmartVizFileContainer\obj\Debug\SmartVizFileContainer.exe
+C:\xampp\htdocs\ViVizPlayCanvas\Tools\SmartVizFileContainer\SmartVizFileContainer\obj\Debug\SmartVizFileContainer.pdb

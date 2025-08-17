@@ -1,0 +1,8 @@
+D:\Projects\SZToSZConverter\SZToSZConverter\bin\Debug\SZToSZ2Converter.exe.config
+D:\Projects\SZToSZConverter\SZToSZConverter\bin\Debug\SZToSZ2Converter.exe
+D:\Projects\SZToSZConverter\SZToSZConverter\bin\Debug\SZToSZ2Converter.pdb
+D:\Projects\SZToSZConverter\SZToSZConverter\obj\Debug\SZToSZ2Converter.exe
+D:\Projects\SZToSZConverter\SZToSZConverter\obj\Debug\SZToSZ2Converter.pdb
+C:\xampp\htdocs\ViVizPlayCanvas\Tools\SZToSZ2Converter\SZToSZConverter\bin\Debug\SZToSZ2Converter.exe.config
+C:\xampp\htdocs\ViVizPlayCanvas\Tools\SZToSZ2Converter\SZToSZConverter\obj\Debug\SZToSZ2Converter.exe
+C:\xampp\htdocs\ViVizPlayCanvas\Tools\SZToSZ2Converter\SZToSZConverter\obj\Debug\SZToSZ2Converter.pdb

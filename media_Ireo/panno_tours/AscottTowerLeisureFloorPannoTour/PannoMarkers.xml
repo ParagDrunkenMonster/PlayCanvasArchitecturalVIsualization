@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PannoMarkers>
+	<FloorPlan file="Leisure_Floor_Background.png" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Leisure_Floor_Background.png" size="10 10" />
+	<ImagesList>
+		<Image name="AllDining_Room" type="Image" file="AllDining_Room.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\AllDining_Room.jpg" />
+		<Image name="AllDining_Room_B" type="Image" file="AllDining_Room_B.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\AllDining_Room_B.jpg" />
+		<Image name="Arobic_Room" type="Image" file="Arobic_Room.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Arobic_Room.jpg" />
+		<Image name="Bar" type="Image" file="Bar.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Bar.jpg" />
+		<Image name="Female_ChangingRoom_B" type="Image" file="Female_ChangingRoom_B.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Female_ChangingRoom_B.jpg" />
+		<Image name="Gym_Room" type="Image" file="Gym_Room.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Gym_Room.jpg" />
+		<Image name="Handicapped_Toilet_Area" type="Image" file="Handicapped_Toilet_Area.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Handicapped_Toilet_Area.jpg" />
+		<Image name="Leisure_Corridor_A" type="Image" file="Leisure_Corridor_A.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Leisure_Corridor_A.jpg" />
+		<Image name="Leisure_Corridor_B" type="Image" file="Leisure_Corridor_B.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Leisure_Corridor_B.jpg" />
+		<Image name="Leisure_Corridor_C" type="Image" file="Leisure_Corridor_C.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Leisure_Corridor_C.jpg" />
+		<Image name="Leisure_Corridor_D" type="Image" file="Leisure_Corridor_D.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Leisure_Corridor_D.jpg" />
+		<Image name="Male_ChangingRoom" type="Image" file="Male_ChangingRoom.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Male_ChangingRoom.jpg" />
+		<Image name="Meeting_Room" type="Image" file="Meeting_Room.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Meeting_Room.jpg" />
+		<Image name="Training_Room" type="Image" file="Training_Room.jpg" originalPath="E:\WorkSpace\PanoTourEditor\Leisure_Floor\Training_Room.jpg" />
+	</ImagesList>
+	<MapData vertices="-0.4979153 0 -0.2109266 -0.3004789 0 -0.2109266 -0.2966453 0 -0.4812034 -0.4653287 0 -0.4812034 -0.2142204 0 0.2050314 -0.2142204 0 -0.2147603 -0.4250747 0 -0.2128434 -0.4365758 0 0.210782 -0.3100632 0 0.4983106 -0.2908947 0 0.2069482 -0.4672455 0 0.2031145 -0.4768298 0 0.5002274 -0.03211892 0 0.5040612 -0.0225346 0 0.2069482 -0.2908947 0 0.197364 -0.2947283 0 0.5021443 0.1097285 0 0.4983106 0.103978 0 0.2031145 -0.01486722 0 0.2069482 -0.02636839 0 0.505978 -0.1720495 0 -0.205176 -0.1739664 0 -0.3891942 -0.2985621 0 -0.3815268 -0.3023958 0 -0.2128434 0.2419917 0 0.4868095 0.2439085 0 0.3123755 0.103978 0 0.3104585 0.1116454 0 0.4944769 0.2400748 0 0.4829757 0.4624303 0 0.4772252 0.4605134 0 0.1130223 0.2879963 0 0.1130223 0.2899131 0 0.2203663 0.1959871 0 0.2165326 0.1825691 0 0.2472022 0.1250633 0 0.2337843 0.1154791 0 0.3104585 0.2477422 0 0.3162092 -0.2103866 0 0.2031145 -0.1279618 0 0.197364 -0.1452135 0 -0.2013423 -0.2199709 0 -0.1994254 -0.1337124 0 0.2050314 0.2074883 0 0.2031145 0.1902366 0 0.130274 -0.1298786 0 0.1283572 0.2822457 0 0.1398583 0.264994 0 -0.05949482 0.1653174 0 -0.05374424 0.1672342 0 0.1341077 0.2879963 0 -0.0460768 0.2860794 0 -0.3221042 0.22474 0 -0.3240211 0.2285737 0 -0.05374424 0.4585965 0 0.1206897 0.4509292 0 -0.1016657 0.2899131 0 -0.1150837 0.2899131 0 0.1206897 0.4643472 0 -0.1035825 0.4432616 0 -0.3240211 0.2879963 0 -0.3201874 0.2899131 0 -0.11125">
+		<Room name="Area_0" targetNode="Bar" indices="3 0 1 1 2 3" />
+		<Room name="Area_1" targetNode="AllDining_Room_B" indices="7 4 5 5 6 7" />
+		<Room name="Area_2" targetNode="AllDining_Room" indices="11 8 9 9 10 11" />
+		<Room name="Area_3" targetNode="Training_Room" indices="15 12 13 13 14 15" />
+		<Room name="Area_4" targetNode="Meeting_Room" indices="19 16 17 17 18 19" />
+		<Room name="Area_5" targetNode="Handicapped_Toilet_Area" indices="23 20 21 21 22 23" />
+		<Room name="Area_6" targetNode="Arobic_Room" indices="27 24 25 25 26 27" />
+		<Room name="Area_7" targetNode="Gym_Room" indices="37 28 29 29 30 31 32 33 34 34 35 36 29 31 32 32 34 36 37 29 32 32 36 37" />
+		<Room name="Area_8" targetNode="Leisure_Corridor_A" indices="41 38 39 39 40 41" />
+		<Room name="Area_9" targetNode="Leisure_Corridor_B" indices="45 42 43 43 44 45" />
+		<Room name="Area_10" targetNode="Leisure_Corridor_D" indices="49 46 47 47 48 49" />
+		<Room name="Area_11" targetNode="Leisure_Corridor_C" indices="53 50 51 51 52 53" />
+		<Room name="Area_12" targetNode="Male_ChangingRoom" indices="57 54 55 55 56 57" />
+		<Room name="Area_13" targetNode="Female_ChangingRoom_B" indices="61 58 59 59 60 61" />
+	</MapData>
+	<EntryPoint name="Leisure_Corridor_A" />
+	<Scene>
+		<Node name="AllDining_Room" image="AllDining_Room" title="AllDining_Room" description="" position="-4.241863 0 -3.401422" rotation="0 0 0" view="-80.40013 -1.999999" clampStart="0" clampEnd="0">
+			<Marker name="AllDining_Room_Marker_34" type="Connection" position="0.9362121 0.01541741 -0.1883516" nextNode="AllDining_Room_B">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+		</Node>
+		<Node name="AllDining_Room_B" image="AllDining_Room_B" title="AllDining_Room_B" description="" position="-3.684192 0 0.7050635" rotation="0 0 0" view="-166.4 -0.5999972" clampStart="0" clampEnd="0">
+			<Marker name="AllDining_Room_B_Marker_35" type="Connection" position="-0.83409 -0.0123329 -0.2904626" nextNode="AllDining_Room">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<Marker name="AllDining_Room_B_Marker_36" type="Connection" position="0.9112856 0.02958721 -0.09238881" nextNode="Bar">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="All Dinning 1" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Arobic_Room" image="Arobic_Room" title="Arobic_Room" description="" position="1.605578 0 4.012738" rotation="0 0 0" view="182.8 1.200001" clampStart="0" clampEnd="0">
+			<Marker name="Arobic_Room_Marker_20" type="Connection" position="-0.5411949 -0.005671058 -0.01890039" nextNode="Gym_Room">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Aerobic Room" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Bar" image="Bar" title="Bar" description="" position="-4.187452 0 2.923384" rotation="0 0 0" view="-121.7999 5.000003" clampStart="0" clampEnd="0">
+			<Marker name="Bar_Marker_37" type="Connection" position="-1.036492 0.0410015 -0.2545865" nextNode="AllDining_Room_B">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Dinning Room 2" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Female_ChangingRoom_B" image="Female_ChangingRoom_B" title="Female_ChangingRoom_B" description="" position="3.774376 0 -2.108431" rotation="0 0 0" view="-225.6001 9.4" clampStart="0" clampEnd="0">
+			<Marker name="Female_ChangingRoom_B_Marker_29" type="Connection" position="-0.6046255 -0.1304269 -0.6438613" nextNode="Leisure_Corridor_C">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Female Changing Room" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Gym_Room" image="Gym_Room" title="Gym_Room" description="" position="3.356469 0 2.637965" rotation="0 0 0" view="95.39997 4.6" clampStart="0" clampEnd="0">
+			<Marker name="Gym_Room_Marker_19" type="Connection" position="-0.2587049 -0.04519778 1.597292" nextNode="Arobic_Room">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<Marker name="Gym_Room_Marker_21" type="Connection" position="-1.077988 -0.01554063 0.2767773" nextNode="Leisure_Corridor_D">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Gym room" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Handicapped_Toilet_Area" image="Handicapped_Toilet_Area" title="Handicapped_Toilet_Area" description="" position="-2.361283 0 -3.036758" rotation="0 0 0" view="0 0" clampStart="0" clampEnd="0">
+			<Marker name="Handicapped_Toilet_Area_Marker_33" type="Connection" position="1.524225 -0.006273759 -0.952445" nextNode="Leisure_Corridor_A">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Handicapped Toilet" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Leisure_Corridor_A" image="Leisure_Corridor_A" title="Leisure_Corridor_A" description="" position="-1.92613 0 0.5314975" rotation="0 0 0" view="0 0" clampStart="0" clampEnd="0">
+			<Marker name="Leisure_Corridor_A_Marker_31" type="Connection" position="0.8463895 -0.05287264 0.2750086" nextNode="Training_Room">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<Marker name="Leisure_Corridor_A_Marker_32" type="Connection" position="-0.8896379 -0.03422343 -0.04662272" nextNode="Handicapped_Toilet_Area">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Corridor 1" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Leisure_Corridor_B" image="Leisure_Corridor_B" title="Leisure_Corridor_B" description="" position="-0.4479283 0 1.528554" rotation="0 0 0" view="-291.7999 9.600008" clampStart="0" clampEnd="0">
+			<Marker name="Leisure_Corridor_B_Marker_7" type="Connection" position="0.4689152 -0.02595122 0.6797261" nextNode="Training_Room">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<Marker name="Leisure_Corridor_B_Marker_8" type="Connection" position="0.6384019 0.005767674 -0.524397" nextNode="Meeting_Room">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<Marker name="Leisure_Corridor_B_Marker_10" type="Connection" position="0.08053902 -0.03747838 -0.8213961" nextNode="Gym_Room">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Corridor 2" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Leisure_Corridor_C" image="Leisure_Corridor_C" title="Leisure_Corridor_C" description="" position="1.256822 0 -1.594295" rotation="0 0 0" view="0 0" clampStart="0" clampEnd="0">
+			<Marker name="Leisure_Corridor_C_Marker_24" type="Connection" position="1.22178 -8.880966E-08 -0.07259452" nextNode="Leisure_Corridor_D">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<Marker name="Leisure_Corridor_C_Marker_25" type="Connection" position="0.1401737 -0.1024164 -1.211561" nextNode="Male_ChangingRoom">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<Marker name="Leisure_Corridor_C_Marker_27" type="Connection" position="-1.215524 -0.05552136 -0.1320473" nextNode="Female_ChangingRoom_B">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Corridor 3" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Leisure_Corridor_D" image="Leisure_Corridor_D" title="Leisure_Corridor_D" description="" position="2.163269 0 0.6795619" rotation="0 0 0" view="793.6 -0.9999988" clampStart="0" clampEnd="0">
+			<Marker name="Leisure_Corridor_D_Marker_22" type="Connection" position="0.8236871 -0.06001018 -0.7954281" nextNode="Gym_Room">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<Marker name="Leisure_Corridor_D_Marker_23" type="Connection" position="-0.9205344 0.004002447 -0.6836431" nextNode="Leisure_Corridor_C">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Corridor 4" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Male_ChangingRoom" image="Male_ChangingRoom" title="Male_ChangingRoom" description="" position="3.933047 0 -0.3298405" rotation="0 0 0" view="-217.6 5.999999" clampStart="0" clampEnd="0">
+			<Marker name="Male_ChangingRoom_Marker_26" type="Connection" position="-0.6514101 -0.04621132 -0.7818445" nextNode="Leisure_Corridor_C">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Male Changing Room" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Meeting_Room" image="Meeting_Room" title="Meeting_Room" description="" position="0.5487121 0 4.249719" rotation="0 0 0" view="202.7999 2.600007" clampStart="0" clampEnd="0">
+			<Marker name="Meeting_Room_Marker_9" type="Connection" position="-1.446762 0.02528779 -0.07582331" nextNode="Leisure_Corridor_B">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Meeting Room" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+		<Node name="Training_Room" image="Training_Room" title="Training_Room" description="" position="-2.430012 0 4.137736" rotation="0 0 0" view="0 0" clampStart="0" clampEnd="0">
+			<Marker name="Training_Room_Marker_3" type="Connection" position="-1.559664 0.02859289 -0.5007539" nextNode="Leisure_Corridor_A">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<Marker name="Training_Room_Marker_4" type="Connection" position="-1.069866 0.05717693 -1.239451" nextNode="Leisure_Corridor_B">
+				<MainElement prefabName="Arrow" showAnim="onShow" hideAnim="onHide" onSelect="onSelect" onDeSelect="onDeSelect" />
+				<SelectedElement />
+			</Marker>
+			<InfoNode FieldName="Room Name" InfoValue="Trainig Room" InfoType="String" />
+			<InfoNode FieldName="Length" InfoValue="xxx sqft" InfoType="String" />
+			<InfoNode FieldName="Breadth" InfoValue="yyy sqft" InfoType="String" />
+		</Node>
+	</Scene>
+</PannoMarkers>

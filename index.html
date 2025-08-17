@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>ViViz</title>
+		<link rel="shortcut icon" type="image/x-icon" href="media/Arrow_Inverted.png" />
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+		<style>
+
+			html, body {
+				height: 100%;
+				overflow: hidden;
+			}
+
+			body {
+				font-family: Monospace;
+				background-color: #fff;
+			}
+
+			.PanoContainer	{
+				position: absolute;
+				border-style: none!important;
+				top: 0%;
+				left: 0%;
+				width: 100%;
+				height:100%;
+				padding:0!important;
+    			margin:0!important;
+			}
+
+			.Viewport {
+				border-style: none!important;
+				top: 0%;
+				left: 0%;
+				width: 100%;
+				height:100%;
+				padding:0!important;
+    			margin:0!important;
+			}
+
+		</style>
+	</head>
+
+	<body>
+		<div id="PanoContainer" class="PanoContainer">
+			<div id="Viewport" class="Viewport"></div>
+		</div>
+		<script src="scripts/loader.min.js"></script>
+		<script>
+			var container = document.getElementById("Viewport");
+			var fullScreenButton = document.getElementById('FullScreenButton');
+			ScriptLoaderMain(container, fullScreenButton);
+		</script>
+	</body>
+</html>
